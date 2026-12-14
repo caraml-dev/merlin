@@ -30,7 +30,7 @@ TIMEOUT=300s
 add_helm_repo() {
     echo "::group::Add Helm repo"
 
-    helm repo add istio https://istio-release.storage.googleapis.com/charts
+    helm repo add istio https://blob.istio.io/istio-release/charts
     helm repo add minio https://charts.min.io/
     helm repo update
 
