@@ -111,4 +111,4 @@ The techical stacks used by Merlin includes the following:
 - [GoogleContainerTools/kaniko](https://github.com/GoogleContainerTools/kaniko) - build container images in Kubernetes
 - [k8s.io](http://k8s.io/api) - Kubernetes API and Golang Client
 - [kubeflow/kfserving](http://github.com/kubeflow/kfserving) - deploy ML models to Kubernetes
-- [GoogleCloudPlatform/spark-on-k8s-operator](github.com/GoogleCloudPlatform/spark-on-k8s-operator) - start Spark Application on Kubernetes
+- [GoogleCloudPlatform/spark-on-k8s-operator](https://github.com/GoogleCloudPlatform/spark-on-k8s-operator) - start Spark Application on Kubernetes
